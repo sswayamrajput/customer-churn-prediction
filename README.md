@@ -146,8 +146,8 @@ Explore interactive Power BI visualizations designed to enhance data exploration
 - **Clone the Repository**
 
   ```` 
-   git clone https://github.com/virajbhutada/Telecom-Customer-Churn-Prediction.git
-   cd Telecom-Customer-Churn-Prediction
+   git clone https://github.com/sswayamrajput/customer-churn-prediction.git
+   cd customer-churn-prediction
    ````
 
 - Install the project dependencies by running the following command
